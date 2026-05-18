@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Registrataion Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form">
+        <h2>Online Registration Form</h2>
+
+        <form onsubmit="return validationForm()">
+
+           <input type="text" id="fname" placeholder="Firstname"> 
+             <p id="fnameError" class="error"></p>
+
+           <input type="text" id="sname" placeholder="Surname">
+             <p id="snameError" class="error"></p>
+
+           <input type="email" id="email" placeholder="Email">
+             <p id="emailError" class="error"></p>
+
+           <input type="number" id="phone" placeholder="Phone Number">
+             <p id="phoneError" class="error"></p>
+
+           <input type="password" id="password" placeholder="Password" onsubmit= "return characters()">
+             <p id="passwordError" class="error"></p>
+             <p id="message">password is <span id="strength"></span></p>
+
+           <input type="password" id="confirmPassword" placeholder="Confirm Password">
+             <p id="confirmPasswordError" class="error"></p>
+
+        <div class="gend">
+            <label class="gender-title">Gender</label>
+            <div class="gender-opt"><label for=""><input type="radio" name ="Gender" value="Male">Male</label></div>
+            <div class="gender-opt"><label for=""><input type="radio" name ="Gender" value="Female">Female</label></div>
+            <div class="gender-opt"><label for=""><input type="radio" name ="Gender" value="Other">Other</label><br><br></div>
+        </div>  
+              <p id="genderError" class="error"></p>
+   
+
+        <div class="terms">
+           <label for="">
+            <input type="checkbox" id="terms"> I agree to the terms and conditions
+           </label><br><br>
+        </div> 
+             <p id="termsError" class="error"></p> 
+           
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
